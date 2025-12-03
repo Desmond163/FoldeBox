@@ -1,0 +1,7 @@
+{
+  "name": "FoldeBox Explorer",
+  "description": "Interactive 3D product demo for FoldeBox - The Enterprise On-Prem AI Server.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
